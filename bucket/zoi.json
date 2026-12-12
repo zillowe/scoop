@@ -1,12 +1,12 @@
 {
-	"version": "1.35.0",
+	"version": "1.35.1",
 	"description": "Advanced Package Manager & Environment Orchestrator",
 	"homepage": "https://gitlab.com/zillowe/zillwen/zusty/zoi",
 	"license": "Apache-2.0",
 	"architecture": {
 		"64bit": {
-			"url": "https://gitlab.com/zillowe/zillwen/zusty/zoi/-/releases/Prod-Release-1.35.0/downloads/zoi-windows-amd64.zip",
-			"hash": "a283b4bbde064b8dbd18893e6eaabde2eed091f1d71f177966fb5e4b4c199717"
+			"url": "https://gitlab.com/zillowe/zillwen/zusty/zoi/-/releases/Prod-Release-1.35.1/downloads/zoi-windows-amd64.zip",
+			"hash": "f39f8c9af88962cc2432b087c7b9bb57f76a59282c52958256fa1bbfef9e8b67"
 		}
 	},
 	"bin": "zoi.exe",
